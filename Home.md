@@ -30,5 +30,11 @@
 |competitionId|int|fk: competition|
 |createdAt|timestamp||
 
-
+## Rating
+|name|type|restrictions|
+|----|----|------------|
+|id|int|pk
+|userId|int|fk: user|
+|submissionId|int|fk: submission|
+|rating|int|1-5|
 
